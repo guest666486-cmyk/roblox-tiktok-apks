@@ -34,7 +34,12 @@
 - Cả hai APK được ký bằng keystore chung (`CN=Roblox VR Mod`). Nếu máy đang cài bản cũ có chữ ký khác, hãy gỡ bản cũ (backup dữ liệu) rồi cài file mới.
 - Không test trên thiết bị thật, chỉ validate bằng `apksigner verify`, `zipalign -c -p 4`, `aapt dump badging` / `aapt2 dump badging`.
 
-- Link trực tiếp:
+- Link trực tiếp (GitHub công khai):
+  - [Repo: roblox-tiktok-apks](https://github.com/guest666486-cmyk/roblox-tiktok-apks)
+  - [Release v1.0](https://github.com/guest666486-cmyk/roblox-tiktok-apks/releases/tag/v1.0)
+  - [RobloxVR-2.750.2046-JOAOLIMZ-BY-SAMRAT.apk (download)](https://github.com/guest666486-cmyk/roblox-tiktok-apks/releases/download/v1.0/RobloxVR-2.750.2046-JOAOLIMZ-BY-SAMRAT.apk)
+  - [TikTokLite-TV-Mouse-48.2.2.apk (download)](https://github.com/guest666486-cmyk/roblox-tiktok-apks/releases/download/v1.0/TikTokLite-TV-Mouse-48.2.2.apk)
+- Link trên máy này:
   - [APK Roblox VR](/data/data/ai.antigem/files/home/projects/RobloxVR-2.750.2046-JOAOLIMZ-BY-SAMRAT.apk)
   - [APK TikTok TV Mouse](/data/data/ai.antigem/files/home/projects/TikTokLite-TV-Mouse-48.2.2.apk)
   - [File gốc Roblox](/data/user/0/ai.antigem/files/home/storage/downloads/ROBLOXVR-JOAOLIMZ-BYSAMRAT.apk)
